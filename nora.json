@@ -1,15 +1,21 @@
 {
-  "version": 62,
+  "version": 63,
   "old": {
     "percent": 0,
     "size": "111 MB"
   },
-  "name": "1.61",
+  "name": "1.62",
   "notes": "Attendance, chat, events, groups and campus posts in one app.",
   "minimum": 0,
   "percent": 100,
-  "sha256": "7ffbeba90adf575412204710d8fbd863df01cd9afe8d33cccc973e0948f455f8",
+  "sha256": "213181e0b777ac555bb831feddc449eb3977fdc6179d89c669d1f3060efbd894",
   "size": 110941002,
-  "url": "https://github.com/prudhviraj0310/nora/releases/download/v1.61/nora.apk",
-  "changes": {}
+  "url": "https://github.com/prudhviraj0310/nora/releases/download/v1.62/nora.apk",
+  "changes": {
+    "62": {
+      "from": "7ffbeba90adf575412204710d8fbd863df01cd9afe8d33cccc973e0948f455f8",
+      "size": 1275702,
+      "url": "https://github.com/prudhviraj0310/nora/releases/download/v1.62/from-62.change"
+    }
+  }
 }
